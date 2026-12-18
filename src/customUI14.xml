@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui" onLoad="Ribbon_Load">
+  <ribbon>
+    <tabs>
+      <tab id="tabAuditor" label="Auditor">
+        <group id="grpTrace" label="Trace">
+          <button id="btnTracePrecedents" label="Precedents" size="large" imageMso="TracePrecedents" screentip="Precedents" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="TracePrecedents"/>
+          <button id="btnTraceDependents" label="Dependents" size="large" imageMso="TraceDependents" screentip="Dependents" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="TraceDependents"/>
+        </group>
+        <group id="grpColor" label="Color">
+          <button id="btnAutoColor" label="Autocolor" size="large" imageMso="ConditionalFormattingMenu" screentip="Autocolor" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="AutoColor"/>
+          <button id="btnBlueBlackCycle" label="Blue / Black" size="normal" imageMso="FontColorPicker" screentip="Blue / Black" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="BlueBlackCycle"/>
+          <button id="btnColorCycle" label="Font Color Cycle" size="normal" imageMso="FontColorMoreColorsDialogExcel" screentip="Font Color Cycle" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="ColorCycle"/>
+          <button id="btnFillCycle" label="Fill Cycle" size="normal" imageMso="CellFillColorPicker" screentip="Fill Cycle" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="FillCycle"/>
+        </group>
+        <group id="grpNumber" label="Number Format">
+          <button id="btnNumberCycle" label="Number" size="normal" imageMso="CommaStyle" screentip="Number" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="NumberCycle"/>
+          <button id="btnPercentCycle" label="Percent" size="normal" imageMso="PercentStyle" screentip="Percent" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="PercentCycle"/>
+          <button id="btnMultipleCycle" label="Multiple" size="normal" imageMso="NumberFormatsDialog" screentip="Multiple" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="MultipleCycle"/>
+          <button id="btnYearCycle" label="Year (A / E)" size="normal" imageMso="HeaderFooterCurrentDate" screentip="Year (A / E)" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="YearCycle"/>
+          <button id="btnIncreaseDecimal" label="More Decimals" size="normal" imageMso="DecimalsIncrease" screentip="More Decimals" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="IncreaseDecimal"/>
+          <button id="btnDecreaseDecimal" label="Fewer Decimals" size="normal" imageMso="DecimalsDecrease" screentip="Fewer Decimals" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="DecreaseDecimal"/>
+        </group>
+        <group id="grpBorders" label="Borders &amp; Alignment">
+          <button id="btnBorderCycle" label="Border Cycle" size="normal" imageMso="BorderOutside" screentip="Border Cycle" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="BorderCycle"/>
+          <button id="btnBorderTop" label="Top Border" size="normal" imageMso="BorderTopNoToggle" screentip="Top Border" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="BorderTop"/>
+          <button id="btnBorderBottom" label="Bottom Border" size="normal" imageMso="BorderBottomNoToggle" screentip="Bottom Border" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="BorderBottom"/>
+          <button id="btnBorderLeft" label="Left Border" size="normal" imageMso="BorderLeftNoToggle" screentip="Left Border" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="BorderLeft"/>
+          <button id="btnBorderRight" label="Right Border" size="normal" imageMso="BorderRightNoToggle" screentip="Right Border" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="BorderRight"/>
+          <button id="btnAlignCycle" label="Alignment Cycle" size="normal" imageMso="AlignCenter" screentip="Alignment Cycle" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="AlignCycle"/>
+        </group>
+        <group id="grpOutline" label="Outline">
+          <button id="btnCollapseGroups" label="Collapse Groups" size="normal" imageMso="OutlineHideDetail" screentip="Collapse Groups" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="CollapseGroups"/>
+          <button id="btnExpandGroups" label="Expand Groups" size="normal" imageMso="OutlineShowDetail" screentip="Expand Groups" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="ExpandGroups"/>
+        </group>
+        <group id="grpSettings" label="Settings">
+          <button id="btnSettings" label="Settings" size="large" imageMso="PropertySheet" screentip="Settings" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="Settings"/>
+        </group>
+      </tab>
+      <tab idMso="TabFormulas">
+        <group id="grpAuditorFormulas" label="Auditor" insertAfterMso="GroupFormulaAuditing">
+          <button id="fbtnTracePrecedents" label="Precedents" size="large" imageMso="TracePrecedents" screentip="Precedents" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="TracePrecedents"/>
+          <button id="fbtnTraceDependents" label="Dependents" size="large" imageMso="TraceDependents" screentip="Dependents" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="TraceDependents"/>
+          <button id="fbtnAutoColor" label="Autocolor" size="large" imageMso="ConditionalFormattingMenu" screentip="Autocolor" getSupertip="Ribbon_Supertip" onAction="Ribbon_Action" tag="AutoColor"/>
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>
